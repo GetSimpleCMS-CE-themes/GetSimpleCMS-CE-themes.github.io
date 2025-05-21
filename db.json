@@ -19,6 +19,24 @@
 		"url":  "https://github.com/GetSimpleCMS-CE-themes/PhotoTheme/archive/main.zip"
 	},
 	{
+		"name": "Seascape2",
+		"thumb": "https://github.com/GetSimpleCMS-CE-themes/Seascape2/blob/main/images/screenshot.png?raw=true",
+		"info": "GS Theme",
+		"author": "NA",
+		"update": "2025.05.21",
+		"repo": "https://github.com/GetSimpleCMS-CE-themes/Seascape2",
+		"url":  "https://github.com/GetSimpleCMS-CE-themes/Seascape2/archive/main.zip"
+	},
+	{
+		"name": "Verti",
+		"thumb": "https://github.com/GetSimpleCMS-CE-themes/Verti/blob/main/images/screenshot.png?raw=true",
+		"info": "Verti by HTML5 UP",
+		"author": "ajlkn",
+		"update": "2025.05.21",
+		"repo": "https://github.com/GetSimpleCMS-CE-themes/Verti",
+		"url":  "https://github.com/GetSimpleCMS-CE-themes/Verti/archive/main.zip"
+	},
+	{
 		"name": "W3 Startup",
 		"thumb": "https://github.com/GetSimpleCMS-CE-themes/W3-Startup/blob/main/images/screenshot.png?raw=true",
 		"info": "W3 based demo theme for GS CE",
