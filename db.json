@@ -1,6 +1,15 @@
 [
 	
 	{
+		"name": "gsStellar",
+		"thumb": "https://github.com/GetSimpleCMS-CE-themes/gsStellar/blob/main/images/screenshot.png?raw=true",
+		"info": "gsStellar theme for GetSimple CMS.",
+		"author": "KingArchee",
+		"update": "2025.09.10",
+		"repo": "https://github.com/GetSimpleCMS-CE-themes/gsStellar",
+		"url":  "https://github.com/GetSimpleCMS-CE-themes/gsStellar/archive/refs/heads/main.zip"
+	},
+	{
 		"name": "ResponsiveCE",
 		"thumb": "https://github.com/GetSimpleCMS-CE-themes/ResponsiveCE/blob/main/images/screenshot.png?raw=true",
 		"info": "Default theme bundled with GS-CE.",
