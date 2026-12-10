@@ -1,5 +1,13 @@
 [
-	
+	{
+		"name": "BS5 Universal",
+		"thumb": "https://github.com/GetSimpleCMS-CE-themes/BS5-Universal/blob/main/images/thumb.png?raw=true",
+		"info": "Bootstrap 5.3 theme with light and dark mode, four navigation styles, three home page layouts and four page layouts. All options in one config file.",
+		"author": "Multicolor",
+		"update": "2026.12.10",
+		"repo": "https://github.com/GetSimpleCMS-CE-themes/BS5-Universal",
+		"url": "https://github.com/GetSimpleCMS-CE-themes/BS5-Universal/archive/refs/heads/main.zip"
+	},
 	{
 		"name": "gsStellar",
 		"thumb": "https://github.com/GetSimpleCMS-CE-themes/gsStellar/blob/main/images/screenshot.png?raw=true",
