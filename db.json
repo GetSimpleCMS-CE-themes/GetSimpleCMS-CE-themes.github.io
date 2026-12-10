@@ -1,84 +1,101 @@
 [
-	{
-		"name": "Atelier",
-		"thumb": "https://github.com/GetSimpleCMS-CE-themes/Atelier/blob/main/images/thumb.png?raw=true",
-		"info": "Editorial theme with three profiles: photographer, architect and restaurant. Gallery lightbox, menu, hours, dark mode and SimplePress settings.",
-		"author": "Multicolor",
-		"update": "2026.12.10",
-		"repo": "https://github.com/GetSimpleCMS-CE-themes/Atelier",
-		"url": "https://github.com/GetSimpleCMS-CE-themes/Atelier/archive/refs/heads/main.zip"
-	},
-	{
-		"name": "TW Universal",
-		"thumb": "https://github.com/GetSimpleCMS-CE-themes/Tailwind-Universal/blob/main/images/thumb.png?raw=true",
-		"info": "Tailwind CSS theme with four carousel variants, ten editable sections, five navigation styles, dark mode and SimplePress settings.",
-		"author": "Multicolor",
-		"update": "2026.12.10",
-		"repo": "https://github.com/GetSimpleCMS-CE-themes/Tailwind-Universal",
-		"url": "https://github.com/GetSimpleCMS-CE-themes/Tailwind-Universal/archive/refs/heads/main.zip"
-	},
-	{
-		"name": "BS5 Universal",
-		"thumb": "https://github.com/GetSimpleCMS-CE-themes/BS5-Universal/blob/main/images/thumb.png?raw=true",
-		"info": "Bootstrap 5.3 theme with light and dark mode, four navigation styles, three home page layouts and four page layouts. Config file plus SimplePress theme settings and live customizer.",
-		"author": "Multicolor",
-		"update": "2026.12.10",
-		"repo": "https://github.com/GetSimpleCMS-CE-themes/BS5-Universal",
-		"url": "https://github.com/GetSimpleCMS-CE-themes/BS5-Universal/archive/refs/heads/main.zip"
-	},
-	{
-		"name": "gsStellar",
-		"thumb": "https://github.com/GetSimpleCMS-CE-themes/gsStellar/blob/main/images/screenshot.png?raw=true",
-		"info": "gsStellar theme for GetSimple CMS.",
-		"author": "KingArchee",
-		"update": "2025.09.10",
-		"repo": "https://github.com/GetSimpleCMS-CE-themes/gsStellar",
-		"url":  "https://github.com/GetSimpleCMS-CE-themes/gsStellar/archive/refs/heads/main.zip"
-	},
-	{
-		"name": "ResponsiveCE",
-		"thumb": "https://github.com/GetSimpleCMS-CE-themes/ResponsiveCE/blob/main/images/screenshot.png?raw=true",
-		"info": "Default theme bundled with GS-CE.",
-		"author": "Multicolor",
-		"update": "2023.12.03",
-		"repo": "https://github.com/GetSimpleCMS-CE-themes/ResponsiveCE",
-		"url":  "https://github.com/GetSimpleCMS-CE-themes/ResponsiveCE/archive/main.zip"
-	},
-	{
-		"name": "PhotoTheme",
-		"thumb": "https://github.com/GetSimpleCMS-CE-themes/PhotoTheme/blob/main/images/screenshot.png?raw=true",
-		"info": "PhotoTheme Theme Customizer (Massive Admin Theme Required)",
-		"author": "Multicolor",
-		"update": "2024.02.04",
-		"repo": "https://github.com/GetSimpleCMS-CE-themes/PhotoTheme",
-		"url":  "https://github.com/GetSimpleCMS-CE-themes/PhotoTheme/archive/main.zip"
-	},
-	{
-		"name": "Seascape2",
-		"thumb": "https://github.com/GetSimpleCMS-CE-themes/Seascape2/blob/main/images/screenshot.png?raw=true",
-		"info": "GS Theme",
-		"author": "NA",
-		"update": "2025.05.21",
-		"repo": "https://github.com/GetSimpleCMS-CE-themes/Seascape2",
-		"url":  "https://github.com/GetSimpleCMS-CE-themes/Seascape2/archive/main.zip"
-	},
-	{
-		"name": "Verti",
-		"thumb": "https://github.com/GetSimpleCMS-CE-themes/Verti/blob/main/images/screenshot.png?raw=true",
-		"info": "Verti by HTML5 UP",
-		"author": "ajlkn",
-		"update": "2025.05.21",
-		"repo": "https://github.com/GetSimpleCMS-CE-themes/Verti",
-		"url":  "https://github.com/GetSimpleCMS-CE-themes/Verti/archive/main.zip"
-	},
-	{
-		"name": "W3 Startup",
-		"thumb": "https://github.com/GetSimpleCMS-CE-themes/W3-Startup/blob/main/images/screenshot.png?raw=true",
-		"info": "W3 based demo theme for GS CE",
-		"author": "risingisland",
-		"update": "2024.05.25",
-		"repo": "https://github.com/GetSimpleCMS-CE-themes/W3-Startup/",
-		"url":  "https://github.com/GetSimpleCMS-CE-themes/W3-Startup/archive/refs/heads/main.zip"
-	}
-	
+  {
+    "name": "Meridian",
+    "thumb": "https://github.com/GetSimpleCMS-CE-themes/Meridian/blob/main/images/thumb.png?raw=true",
+    "info": "Corporate and agency theme with three home layouts, services, case studies, pricing, FAQ, team sections, four navigation styles, dark mode and SimplePress settings.",
+    "author": "Multicolor",
+    "update": "2026.12.10",
+    "repo": "https://github.com/GetSimpleCMS-CE-themes/Meridian",
+    "url": "https://github.com/GetSimpleCMS-CE-themes/Meridian/archive/refs/heads/main.zip"
+  },
+  {
+    "name": "Column",
+    "thumb": "https://github.com/GetSimpleCMS-CE-themes/Column/blob/main/images/thumb.png?raw=true",
+    "info": "Editorial magazine theme: articles live as child pages of category pages. Featured story, latest grid, topics, editors picks, quote and newsletter sections, four navigation styles, dark mode and SimplePress settings.",
+    "author": "Multicolor",
+    "update": "2026.12.10",
+    "repo": "https://github.com/GetSimpleCMS-CE-themes/Column",
+    "url": "https://github.com/GetSimpleCMS-CE-themes/Column/archive/refs/heads/main.zip"
+  },
+  {
+    "name": "Atelier",
+    "thumb": "https://github.com/GetSimpleCMS-CE-themes/Atelier/blob/main/images/thumb.png?raw=true",
+    "info": "Editorial theme with three profiles: photographer, architect and restaurant. Gallery lightbox, menu, hours, dark mode and SimplePress settings.",
+    "author": "Multicolor",
+    "update": "2026.12.10",
+    "repo": "https://github.com/GetSimpleCMS-CE-themes/Atelier",
+    "url": "https://github.com/GetSimpleCMS-CE-themes/Atelier/archive/refs/heads/main.zip"
+  },
+  {
+    "name": "TW Universal",
+    "thumb": "https://github.com/GetSimpleCMS-CE-themes/Tailwind-Universal/blob/main/images/thumb.png?raw=true",
+    "info": "Tailwind CSS theme with four carousel variants, ten editable sections, five navigation styles, dark mode and SimplePress settings.",
+    "author": "Multicolor",
+    "update": "2026.12.10",
+    "repo": "https://github.com/GetSimpleCMS-CE-themes/Tailwind-Universal",
+    "url": "https://github.com/GetSimpleCMS-CE-themes/Tailwind-Universal/archive/refs/heads/main.zip"
+  },
+  {
+    "name": "BS5 Universal",
+    "thumb": "https://github.com/GetSimpleCMS-CE-themes/BS5-Universal/blob/main/images/thumb.png?raw=true",
+    "info": "Bootstrap 5.3 theme with light and dark mode, four navigation styles, three home page layouts and four page layouts. Config file plus SimplePress theme settings and live customizer.",
+    "author": "Multicolor",
+    "update": "2026.12.10",
+    "repo": "https://github.com/GetSimpleCMS-CE-themes/BS5-Universal",
+    "url": "https://github.com/GetSimpleCMS-CE-themes/BS5-Universal/archive/refs/heads/main.zip"
+  },
+  {
+    "name": "gsStellar",
+    "thumb": "https://github.com/GetSimpleCMS-CE-themes/gsStellar/blob/main/images/screenshot.png?raw=true",
+    "info": "gsStellar theme for GetSimple CMS.",
+    "author": "KingArchee",
+    "update": "2025.09.10",
+    "repo": "https://github.com/GetSimpleCMS-CE-themes/gsStellar",
+    "url": "https://github.com/GetSimpleCMS-CE-themes/gsStellar/archive/refs/heads/main.zip"
+  },
+  {
+    "name": "ResponsiveCE",
+    "thumb": "https://github.com/GetSimpleCMS-CE-themes/ResponsiveCE/blob/main/images/screenshot.png?raw=true",
+    "info": "Default theme bundled with GS-CE.",
+    "author": "Multicolor",
+    "update": "2023.12.03",
+    "repo": "https://github.com/GetSimpleCMS-CE-themes/ResponsiveCE",
+    "url": "https://github.com/GetSimpleCMS-CE-themes/ResponsiveCE/archive/main.zip"
+  },
+  {
+    "name": "PhotoTheme",
+    "thumb": "https://github.com/GetSimpleCMS-CE-themes/PhotoTheme/blob/main/images/screenshot.png?raw=true",
+    "info": "PhotoTheme Theme Customizer (Massive Admin Theme Required)",
+    "author": "Multicolor",
+    "update": "2024.02.04",
+    "repo": "https://github.com/GetSimpleCMS-CE-themes/PhotoTheme",
+    "url": "https://github.com/GetSimpleCMS-CE-themes/PhotoTheme/archive/main.zip"
+  },
+  {
+    "name": "Seascape2",
+    "thumb": "https://github.com/GetSimpleCMS-CE-themes/Seascape2/blob/main/images/screenshot.png?raw=true",
+    "info": "GS Theme",
+    "author": "NA",
+    "update": "2025.05.21",
+    "repo": "https://github.com/GetSimpleCMS-CE-themes/Seascape2",
+    "url": "https://github.com/GetSimpleCMS-CE-themes/Seascape2/archive/main.zip"
+  },
+  {
+    "name": "Verti",
+    "thumb": "https://github.com/GetSimpleCMS-CE-themes/Verti/blob/main/images/screenshot.png?raw=true",
+    "info": "Verti by HTML5 UP",
+    "author": "ajlkn",
+    "update": "2025.05.21",
+    "repo": "https://github.com/GetSimpleCMS-CE-themes/Verti",
+    "url": "https://github.com/GetSimpleCMS-CE-themes/Verti/archive/main.zip"
+  },
+  {
+    "name": "W3 Startup",
+    "thumb": "https://github.com/GetSimpleCMS-CE-themes/W3-Startup/blob/main/images/screenshot.png?raw=true",
+    "info": "W3 based demo theme for GS CE",
+    "author": "risingisland",
+    "update": "2024.05.25",
+    "repo": "https://github.com/GetSimpleCMS-CE-themes/W3-Startup/",
+    "url": "https://github.com/GetSimpleCMS-CE-themes/W3-Startup/archive/refs/heads/main.zip"
+  }
 ]
