@@ -1,5 +1,14 @@
 [
 	{
+		"name": "Atelier",
+		"thumb": "https://github.com/GetSimpleCMS-CE-themes/Atelier/blob/main/images/thumb.png?raw=true",
+		"info": "Editorial theme with three profiles: photographer, architect and restaurant. Gallery lightbox, menu, hours, dark mode and SimplePress settings.",
+		"author": "Multicolor",
+		"update": "2026.12.10",
+		"repo": "https://github.com/GetSimpleCMS-CE-themes/Atelier",
+		"url": "https://github.com/GetSimpleCMS-CE-themes/Atelier/archive/refs/heads/main.zip"
+	},
+	{
 		"name": "TW Universal",
 		"thumb": "https://github.com/GetSimpleCMS-CE-themes/Tailwind-Universal/blob/main/images/thumb.png?raw=true",
 		"info": "Tailwind CSS theme with four carousel variants, ten editable sections, five navigation styles, dark mode and SimplePress settings.",
