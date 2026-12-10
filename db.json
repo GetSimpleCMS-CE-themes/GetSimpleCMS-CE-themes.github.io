@@ -1,5 +1,14 @@
 [
   {
+    "name": "Campus",
+    "thumb": "https://github.com/GetSimpleCMS-CE-themes/Campus/blob/main/images/thumb.png?raw=true",
+    "info": "Academic theme for colleges, schools and course providers. Three home layouts, programs, faculty, campus gallery, admissions and events sections, four navigation styles, dark mode and SimplePress settings.",
+    "author": "Multicolor",
+    "update": "2026.12.10",
+    "repo": "https://github.com/GetSimpleCMS-CE-themes/Campus",
+    "url": "https://github.com/GetSimpleCMS-CE-themes/Campus/archive/refs/heads/main.zip"
+  },
+  {
     "name": "Meridian",
     "thumb": "https://github.com/GetSimpleCMS-CE-themes/Meridian/blob/main/images/thumb.png?raw=true",
     "info": "Corporate and agency theme with three home layouts, services, case studies, pricing, FAQ, team sections, four navigation styles, dark mode and SimplePress settings.",
