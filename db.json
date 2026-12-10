@@ -2,7 +2,7 @@
 	{
 		"name": "BS5 Universal",
 		"thumb": "https://github.com/GetSimpleCMS-CE-themes/BS5-Universal/blob/main/images/thumb.png?raw=true",
-		"info": "Bootstrap 5.3 theme with light and dark mode, four navigation styles, three home page layouts and four page layouts. All options in one config file.",
+		"info": "Bootstrap 5.3 theme with light and dark mode, four navigation styles, three home page layouts and four page layouts. Config file plus SimplePress theme settings and live customizer.",
 		"author": "Multicolor",
 		"update": "2026.12.10",
 		"repo": "https://github.com/GetSimpleCMS-CE-themes/BS5-Universal",
